@@ -1,4 +1,5 @@
 # One link per line. Lines starting with # are ignored.
+!safesearch
 linkedin.com
 mytltf.com
 coop.gov.bd
